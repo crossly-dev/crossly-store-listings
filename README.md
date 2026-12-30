@@ -14,6 +14,9 @@ Crossly is a crosslisting and inventory tool for resellers: <https://crossly.net
 | Crossly for Garmin | Watch companion for sellers | [crossly-garmin](https://github.com/crossly-dev/crossly-garmin) |
 | Crossly for Amazfit | Watch companion for sellers | [crossly-zepp](https://github.com/crossly-dev/crossly-zepp) |
 | Crossly for Huawei watches | Watch companion for sellers | [crossly-huawei](https://github.com/crossly-dev/crossly-huawei) |
+| Crossly Shop for Garmin | Watch companion for buyers | [crossly-shop-garmin](https://github.com/crossly-dev/crossly-shop-garmin) |
+| Crossly Shop for Amazfit | Watch companion for buyers | [crossly-shop-zepp](https://github.com/crossly-dev/crossly-shop-zepp) |
+| Crossly Shop for Huawei watches | Watch companion for buyers | [crossly-shop-huawei](https://github.com/crossly-dev/crossly-shop-huawei) |
 
 ## Status
 
@@ -31,6 +34,9 @@ submitted yet.
 | [Garmin Connect IQ](garmin-connect-iq/LISTING.md) | Garmin watch app | Ready | Ready | Needs the developer key | None | Waiting for the account |
 | [Zepp App Store](zepp-amazfit/LISTING.md) | Amazfit watch app | Ready | Icon only | Needs the appId | None | Waiting for the account |
 | [Huawei AppGallery, watch](huawei-appgallery-watch/LISTING.md) | Huawei watch app | Ready | Icon only | Needs signing | None | Waiting for the account |
+| [Garmin Connect IQ, Crossly Shop](garmin-connect-iq/SHOP-LISTING.md) | Garmin buyer watch app | Ready | Ready | Needs the developer key | None | Waiting for the account and for the buyer glance route to be live |
+| [Zepp App Store, Crossly Shop](zepp-amazfit/SHOP-LISTING.md) | Amazfit buyer watch app | Ready | Icon only | Needs the appId | None | Waiting for the account and for the buyer glance route to be live |
+| [Huawei AppGallery, watch, Crossly Shop](huawei-appgallery-watch/SHOP-LISTING.md) | Huawei buyer watch app | Ready | Icon only | Needs signing | None | Waiting for the account and for the buyer glance route to be live |
 
 Stores that were looked at and left out: [REJECTED.md](REJECTED.md).
 
