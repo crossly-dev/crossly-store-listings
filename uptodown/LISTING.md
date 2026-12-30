@@ -1,7 +1,13 @@
 # Uptodown
 
-**Status: not submitted. No account yet.** The sign-up form needs nothing but an organization name, an email and
-a password. Registering accepts Uptodown's developer agreement, so it waits for the owner's yes.
+**Status: both apps submitted on 2026-12-30 and waiting for Uptodown's editors.** The console shows "Pending
+revision" for Crossly Seller (version 1.0.0, code 7) and Crossly Shop (version 1.0.0, code 12). The public pages
+appear once the editors publish them. Uptodown stored each APK unchanged (same SHA-256 as in
+[BINARIES.md](../BINARIES.md)).
+
+As entered: category Productivity / Personal for the seller app (Uptodown has no business category) and
+Lifestyle / Shopping for the buyer app, age rating 12+, developer Crossly, United States, four screenshots and
+the featured image per app. App details cannot be edited while the review is open.
 
 Why it matters: free, no revenue share, and each app gets a real page (`https://<name>.en.uptodown.com/android`)
 whose developer row links to the developer's website with an ordinary followed link.

@@ -17,12 +17,13 @@ Crossly is a crosslisting and inventory tool for resellers: <https://crossly.net
 
 ## Status
 
-As of 2026-12-30. Nothing has been submitted to any store on this page yet.
+As of 2026-12-30. Both Android apps are submitted to Uptodown and waiting for its editors. Nothing else is
+submitted yet.
 
 | Store | Apps | Listing text | Images | Binary | Account | State |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Samsung Galaxy Store](samsung-galaxy-store/LISTING.md) | Seller, Shop | Ready | Ready | Ready (APK) | None | Waiting for the seller account |
-| [Uptodown](uptodown/LISTING.md) | Seller, Shop | Ready | Ready | Ready (APK) | None | Waiting for a yes to the developer agreement |
+| [Uptodown](uptodown/LISTING.md) | Seller, Shop | Ready | Ready | Ready (APK) | Yes | **Submitted 2026-12-30, in review** (console status "Pending revision") |
 | [APKPure](apkpure/LISTING.md) | Seller, Shop | Ready | Ready | Ready (APK) | None | Waiting for the account |
 | [Amazon Appstore](amazon-appstore/LISTING.md) | Seller, Shop | Ready | Ready | Ready (APK) | Started | Waiting for a mobile number and the developer registration |
 | [Xiaomi GetApps](xiaomi-getapps/LISTING.md) | Seller, Shop | Ready | Ready | Ready (APK) | None | Low priority. Waiting for the account |
