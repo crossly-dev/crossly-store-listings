@@ -3,79 +3,37 @@
 The buyer watch app. The seller watch app, Crossly, is in [LISTING.md](LISTING.md); the two are separate store
 entries with separate appIds.
 
-**Status on 2026-12-30: not submitted. The developer account exists (nickname Crossly, country United States),
-the route the app reads is live, the app is created in the console with appId `1145494`, and the package
-`crossly-shop-zepp-v0.1.0.zab` carries that appId**
-(<https://github.com/crossly-dev/crossly-shop-zepp/releases/tag/v0.1.0>). Open:
+**Status on 2026-12-31: not submitted. Package `crossly-shop-zepp-v0.1.2.zab` (appId `1145494`), screenshots and the review
+note are ready; the release form is filled in the browser and waits for a person to press Submit for Review** (that
+press accepts the Zepp Open Platform Service Agreement). The console has no "save draft":
+`repro/_zepp_fill_release.mjs shop` fills the form again. Console record:
+<https://console.zepp.com/#/service/app/audit/form/create/app?id=17505>. Release:
+<https://github.com/crossly-dev/crossly-shop-zepp/releases/tag/v0.1.2>.
 
-1. **Screenshots.** The form requires 1 to 10 PNG per shape, 360 x 360 px: round (transparent background) and
-   square. None exist.
-2. A read-only demo buyer token for the review note.
-3. The form's "Work Statement" box (Zepp Open Platform Service Agreement, already ticked by the console) and
-   **Submit for Review** are pressed by a person. The console has no "save draft": a filled form lives only in
-   the browser tab. `repro/_zepp_fill_release.mjs shop` fills it again in one go.
+Why 0.1.2 and not 0.1.0: run in the Zepp OS Simulator for the first time, the app did not start (the bundled ZML
+library used newer JavaScript than the watch reads; fixed in 0.1.1 by lowering it to ES2018 at build time), and the
+demo build's screen stayed empty (a redraw in the moment the page is built; fixed in 0.1.2).
 
-Form values the console offers and the ones chosen: Service Category `General`; App Classification `Lifestyle`
-(there is no Shopping); Distribution `Selected Countries or Regions`: United States; Pricing `Free`; App
-Permissions `Connect to the network`; third party SDKs `No`; full music tracks `No`. Console record:
-<https://console.zepp.com/#/service/app/audit/form/create/app?id=17505>.
+Form values: Service Category `General`; App Classification `Lifestyle` (there is no Shopping); Distribution `Selected Countries or Regions`: United States; Pricing `Free`; App Permissions `Connect to the network`; third party SDKs `No`; full music tracks `No`.
 
-App source: <https://github.com/crossly-dev/crossly-shop-zepp>. Its
-[STORE.md](https://github.com/crossly-dev/crossly-shop-zepp/blob/main/STORE.md) has the listing copy, the privacy
-statement to paste, the review note and the form, field by field.
+## Screenshots
 
-Console: <https://console.zepp.com/>.
+Real output of the Zepp OS Simulator 2.1.4 running the `v0.1.2` demo build (`node scripts/demo.mjs on`: sample data,
+no customer data, no other company's product names), taken with the simulator's own Screenshot function on Balance
+v2.0.0 (round, 480 x 480) and Active v2.1.1 (square, 390 x 450), then scaled to the store's 360 x 360 by
+`zepp_export` (round: whole picture; square: 360 high, centred on a transparent canvas). Nothing is drawn or
+retouched. To open a list screen without touching the emulator, that page was listed first in a local, uncommitted
+copy of `app.json`; the page code and the data are the released demo build.
 
-## What is left, in order
-
-1. **Crossly:** deploy the buyer glance route, then check it with one call and a read-only buyer token (the
-   command is in the app repository's TESTING.md, "one call by hand").
-2. **Owner:** register at <https://console.zepp.com/> (Login, then Sign Up), once for both watch apps. Pick the
-   country with care: Zepp says it cannot be changed later. Set the nickname to `Crossly`. Registering accepts the
-   Zepp Developer Service Agreement linked at the bottom of the console. Free.
-3. Create the app `Crossly Shop` in the console. The console gives it an appId.
-4. Put that appId in `app.json` of `crossly-dev/crossly-shop-zepp` (it replaces the placeholder `1099878`; the
-   same number is pinned in `test/project.test.js`), tag a release and take the `.zab` from the GitHub release.
-5. Run the app on one round and one square watch (TESTING.md, step 4) and make the screenshots (see below).
-6. Fill in the form from STORE.md, upload the `.zab`, add the review note with a read-only demo token, submit.
-
-## Form fields
-
-| Field | Value |
-| --- | --- |
-| App name | `Crossly Shop` |
-| Short description | `Your orders on the way, offers waiting on you and price drops, on your wrist.` |
-| Long description | The description in the app repository's STORE.md |
-| What's new | `First release.` |
-| Category | Shopping if the form offers it, else Tools or Lifestyle |
-| Price | Free, no payments. Nothing can be bought from the watch. |
-| Languages | English |
-| Privacy statement | The text in the app repository's STORE.md. Policy URL: https://crossly.net/privacy |
-| Support | support@crossly.net and https://crossly.net/shop |
-| Permissions shown | Device information, Local storage |
-
-The demo token for the review note must be a read-only Personal Access Token of a demo buyer account, with the
-scopes `buyer:orders:read`, `buyer:offers:read`, `buyer:wishlist:read` and `buyer:profile:read`. It is created by
-the owner at submission time and deleted after approval. It is never written in this repository.
-
-## Assets
-
-| Asset | Requirement | State |
+| File | Screen | Shape |
 | --- | --- | --- |
-| Store icon | 240 x 240 PNG, a circle on a transparent background | Ready: `assets/shop-icon-240.png` |
-| Screenshots, round | 360 x 360 PNG, 3 or more | **Missing** |
-| Screenshots, square | 360 x 360 PNG, 3 or more | **Missing** |
-| Package | `.zab` | Built by CI (artifact `crossly-shop-zepp-zab`). Needs the real appId. |
+| `assets/shop-round-1-today.png` | Today | round |
+| `assets/shop-round-2-orders.png` | Orders | round |
+| `assets/shop-round-3-offers.png` | Offers | round |
+| `assets/shop-round-4-drops.png` | Price drops | round |
+| `assets/shop-square-1-today.png` | Today | square |
+| `assets/shop-square-2-orders.png` | Orders | square |
+| `assets/shop-square-3-offers.png` | Offers | square |
+| `assets/shop-square-4-drops.png` | Price drops | square |
 
-The icon is the Crossly Shop app icon (the white and green strokes on a near black square), placed whole on a
-white circle by the repository's icon script, because Zepp does not accept a near black background plate. It is
-the same file as `store/icon-240.png` in the app repository.
-
-The screenshots are missing because the app has never run on a watch or in Zepp's simulator, and the simulator
-needs a Zepp login. Nothing here is drawn by hand to stand in for them. Once the account exists and the route is
-live they can be taken with the simulator's screenshot button.
-
-Review: Zepp says 1 to 5 working days.
-
-The app has passed its unit tests and a real `zeus build` in CI only. It has never run on a watch, and no request
-to Crossly has succeeded yet.
+The app has run in the simulator only, never on a watch.
