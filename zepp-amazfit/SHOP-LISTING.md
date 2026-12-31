@@ -3,10 +3,22 @@
 The buyer watch app. The seller watch app, Crossly, is in [LISTING.md](LISTING.md); the two are separate store
 entries with separate appIds.
 
-**Status: not submitted. No Zepp developer account yet, and the route the app reads is not live yet.** The Zepp
-sign-up form has a picture code that a person has to type. `GET https://crossly.net/api/v1/buyer/glance` answered
-404 on 2026-12-30: until it is deployed the app can only show "Crossly couldn't load this right now", so it must
-not be submitted before then.
+**Status on 2026-12-30: not submitted. The developer account exists (nickname Crossly, country United States),
+the route the app reads is live, the app is created in the console with appId `1145494`, and the package
+`crossly-shop-zepp-v0.1.0.zab` carries that appId**
+(<https://github.com/crossly-dev/crossly-shop-zepp/releases/tag/v0.1.0>). Open:
+
+1. **Screenshots.** The form requires 1 to 10 PNG per shape, 360 x 360 px: round (transparent background) and
+   square. None exist.
+2. A read-only demo buyer token for the review note.
+3. The form's "Work Statement" box (Zepp Open Platform Service Agreement, already ticked by the console) and
+   **Submit for Review** are pressed by a person. The console has no "save draft": a filled form lives only in
+   the browser tab. `repro/_zepp_fill_release.mjs shop` fills it again in one go.
+
+Form values the console offers and the ones chosen: Service Category `General`; App Classification `Lifestyle`
+(there is no Shopping); Distribution `Selected Countries or Regions`: United States; Pricing `Free`; App
+Permissions `Connect to the network`; third party SDKs `No`; full music tracks `No`. Console record:
+<https://console.zepp.com/#/service/app/audit/form/create/app?id=17505>.
 
 App source: <https://github.com/crossly-dev/crossly-shop-zepp>. Its
 [STORE.md](https://github.com/crossly-dev/crossly-shop-zepp/blob/main/STORE.md) has the listing copy, the privacy

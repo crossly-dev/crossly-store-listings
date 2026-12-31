@@ -1,7 +1,17 @@
 # Garmin Connect IQ Store
 
-**Status: not submitted. No Garmin developer account yet.** Garmin's sign-in page shows a bot check to automated
-browsers, so a person has to sign in once. The listing, icon, hero image and screenshots are ready.
+**Status on 2026-12-30: not submitted. The developer account exists (display name Crossly), the package is built
+and signed, and the upload form is one press from step 2.** Two things are open:
+
+1. The upload page says "By submitting this app, you agree to our Developer License Agreement and Terms of Use."
+   Pressing **Continue** there is that acceptance, so a person presses it. The agreement text as read on
+   2026-12-30 is saved outside this repository (`scratch/altstores/agreements/garmin-connect-iq-2026-12-30.txt`).
+2. The review note needs a read-only demo token. None exists yet.
+
+Done: developer key generated (kept outside every repository, and set as the secret `GARMIN_DEVELOPER_KEY` of
+both watch app repositories: the same key signs Crossly and Crossly Shop, for good), tag `v1.0.0` pushed,
+`crossly-garmin-1.0.0.iq` built by the Release workflow
+(<https://github.com/crossly-dev/crossly-garmin/releases/tag/v1.0.0>).
 
 App source: <https://github.com/crossly-dev/crossly-garmin>. Its
 [STORE.md](https://github.com/crossly-dev/crossly-garmin/blob/main/STORE.md) has the full submission steps.
@@ -56,7 +66,11 @@ approval. It is never written in this repository.
 | Screenshots | At least one, PNG | `assets/screenshot-*.png` (8 files: Today, Orders, Order detail and the glance on Venu 3, fenix 7 and Venu Sq 2) |
 
 The screenshots are real output of Garmin's simulator running the app's demo build (sample data, no customer
-data), taken by the repository's CI. The hero image is made from two of them.
+data), taken and cut out by the repository's CI: run
+[52889141099](https://github.com/crossly-dev/crossly-garmin/actions/runs/52889141099) of commit `b33e9eb`, folder
+`screens/store` of the artifact. The demo orders carry plain item names (no other company's product names); the
+marketplace of each order is still named, because that is what the app shows. The hero image is made from two
+Today screens of an earlier run (numbers only).
 
 Review: Garmin says usually within 72 hours.
 
