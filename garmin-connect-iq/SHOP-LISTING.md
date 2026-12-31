@@ -1,18 +1,20 @@
 # Garmin Connect IQ Store: Crossly Shop (the buyer's watch app)
 
-**Status on 2026-12-30: not submitted. The developer account exists (display name Crossly), the route the app
-reads is live (`GET https://crossly.net/api/v1/buyer/glance` answers 401 without a token), the package is built
-and signed, and the upload form is one press from step 2.** Three things are open:
+**Status: submitted 2026-12-30, "App pending" (Garmin says up to 3 days).** Store page, visible only to the
+developer account until approval: <https://apps.garmin.com/apps/cdb08781-f967-4d0e-8887-d3ff50e70c25>. Developer
+shown: Crossly. Package `crossly-shop-garmin-1.0.0.iq`
+(<https://github.com/crossly-dev/crossly-shop-garmin/releases/tag/v1.0.0>), signed with the developer key that
+also signs Crossly for Garmin.
 
-1. The upload page says "By submitting this app, you agree to our Developer License Agreement and Terms of Use."
-   Pressing **Continue** there is that acceptance, so a person presses it.
-2. The review note needs a read-only demo buyer token. None exists yet.
-3. **The hero image must be remade.** `assets/shop-hero-1440x720.png` was composed from two Today screens that
-   name another company's product. Do not upload it. The screenshots below are new and clean.
+What the upload form took (it has no "save draft" and **no field for a note to the reviewer**): title, description,
+what's new, hero image, category `Lifestyle` (no subcategory offered), collects user data `Yes` with the privacy
+policy URL, ANT+ `No`, regional limits `No`, cover image 500 x 500, five screen images (the form's limit: Today,
+Orders, Offers, Price drops, the glance), contact email support@crossly.net, source code URL, review notifications
+`Yes`, new compatible devices `Yes`, monetization `No`. Companion app and hardware URLs: left empty.
 
-Done: the developer key of Crossly for Garmin is also the secret `GARMIN_DEVELOPER_KEY` of this app's repository,
-tag `v1.0.0` pushed, `crossly-shop-garmin-1.0.0.iq` built by the Release workflow
-(<https://github.com/crossly-dev/crossly-shop-garmin/releases/tag/v1.0.0>).
+A read-only demo buyer token exists for a reviewer who asks (kept outside every repository). The form gave no
+place to hand it over, so the reviewer sees the app's "Not connected" screen unless Garmin writes to the contact
+address.
 
 This is a **second, separate store entry**, next to Crossly for Garmin (the seller's app, [LISTING.md](LISTING.md)):
 its own app id, its own title, its own package. The same developer account and the same developer key serve both.
@@ -97,8 +99,9 @@ commit `8907d5e`, folder `screens/store` of artifact `screens-<commit>`. Each fi
 out of the simulator window's capture and saved with a 256 colour palette (each under 150 KB); nothing is drawn or
 retouched. The demo build shows the "busy account" example of the api's contract with plain item titles in place
 of the brand names (`fixtures/demo-titles.json` in the app repository): sample data, no customer data, no other
-company's product names. The hero image predates that change and still shows a brand name: remake it from
-`shop-screenshot-today-venu3.png` and `shop-screenshot-today-venusq2.png` before it is used. The store icon is
+company's product names. The hero image was remade on 2026-12-30 from `shop-screenshot-today-venu3.png` and
+`shop-screenshot-today-venusq2.png` (cut out and placed where the old device pictures stood; the mark, the words and
+the background are the old hero's). The store icon is
 the phone app's icon, scaled to 500 x 500.
 
 The same artifact also holds Today after a failed refresh ("Not updated"), the screens of a token with one

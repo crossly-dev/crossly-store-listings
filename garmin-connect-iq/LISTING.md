@@ -1,12 +1,16 @@
 # Garmin Connect IQ Store
 
-**Status on 2026-12-30: not submitted. The developer account exists (display name Crossly), the package is built
-and signed, and the upload form is one press from step 2.** Two things are open:
+**Status on 2026-12-30: not submitted. The developer account exists (display name Crossly), the package is built,
+signed and verified by the store, and the details form is filled in the browser.** The form has no "save draft"
+and no field for a note to the reviewer; `repro/_garmin_fill_details.mjs seller` fills it again.
 
-1. The upload page says "By submitting this app, you agree to our Developer License Agreement and Terms of Use."
-   Pressing **Continue** there is that acceptance, so a person presses it. The agreement text as read on
-   2026-12-30 is saved outside this repository (`scratch/altstores/agreements/garmin-connect-iq-2026-12-30.txt`).
-2. The review note needs a read-only demo token. None exists yet.
+Open: **a demo store a reviewer can read.** The seller review account is a sandbox seller, and Crossly refuses to
+create a live Personal Access Token for it (`credential_environment_mismatch`), so no token of that account can
+answer `GET /api/v1/glance`. Not submitted until a live demo store exists.
+
+Chosen in the form: category `Business` (no subcategory offered), collects user data `Yes` with the privacy
+policy URL, ANT+ `No`, regional limits `No`, five screen images (the form's limit), contact email
+support@crossly.net, source code URL, monetization `No`.
 
 Done: developer key generated (kept outside every repository, and set as the secret `GARMIN_DEVELOPER_KEY` of
 both watch app repositories: the same key signs Crossly and Crossly Shop, for good), tag `v1.0.0` pushed,
